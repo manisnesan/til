@@ -11,3 +11,5 @@ Principles
 - Reveal Hidden Game: (strategy, layers, ways of thinking)
 - Learn through Social & from Community (Interactive & Engaging)
 - Master Game of Learning (Set your focus, motivation, organize process)
+
+Reference: Youtube - David Perkins on Play the Whole Game
